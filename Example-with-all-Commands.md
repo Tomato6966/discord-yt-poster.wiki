@@ -19,7 +19,7 @@ client.on("ready", () => {
 //Log Message
 client.on("message", async (message) => {
     //if in a dm or msg from a bot, return 
-    if (!message.Guild || message.author.bot) return; 
+    if (!message.guild || message.author.bot) return; 
 
     const args = message.content.slice(prefix.length).trim().split(" ");
     const cmd = args.shift().toLowerCase();
@@ -67,8 +67,8 @@ client.on("message", async (message) => {
     if (cmd === "set" || cmd === "add" || cmd === "youtube") {
         if(!message.member.hasPermission("ADMINISTRATOR")) return message.reply(":x: Not allowed!")
         let ChannelLink = args[0];
-        let DiscordChannel = message.mentions.channels.filter(c => c.Guild.id == message.Guild.id).first() || message.Guild.channels.cache.get(args[1]);
-        let DiscordUser = message.mentions.members.filter(m => m.Guild.id == message.Guild.id).first()?.user || message.Guild.members.cache.get(args[2])?.user;
+        let DiscordChannel = message.mentions.channels.filter(c => c.guild.id == message.guild.id).first() || message.guild.channels.cache.get(args[1]);
+        let DiscordUser = message.mentions.members.filter(m => m.guild.id == message.guild.id).first()?.user || message.guild.members.cache.get(args[2])?.user;
         let Notification = args.slice(3).join(" ") || client.YTP.options.defaults.Notification;
         let preventDuplicates = true;
         if(!ChannelLink || !DiscordChannel || !DiscordUser) return message.reply(`:x: Usage: \`${prefix}set <LINK> <CHANNEL> <USER> [TEXT...]\`\n\n**Replacements:**\n` + toreplace_format)
@@ -87,8 +87,8 @@ client.on("message", async (message) => {
     if (cmd === "edit" || cmd === "change" || cmd === "adjust") {
         if(!message.member.hasPermission("ADMINISTRATOR")) return message.reply(":x: Not allowed!")
         let ChannelLink = args[0];
-        let DiscordChannel = message.mentions.channels.filter(c => c.Guild.id == message.Guild.id).first() || message.Guild.channels.cache.get(args[1]);
-        let DiscordUser = message.mentions.members.filter(m => m.Guild.id == message.Guild.id).first()?.user || message.Guild.members.cache.get(args[2])?.user;
+        let DiscordChannel = message.mentions.channels.filter(c => c.guild.id == message.guild.id).first() || message.guild.channels.cache.get(args[1]);
+        let DiscordUser = message.mentions.members.filter(m => m.guild.id == message.guild.id).first()?.user || message.guild.members.cache.get(args[2])?.user;
         let Notification = args.slice(3).join(" ") || client.YTP.options.defaults.Notification;
         if(!ChannelLink || !DiscordChannel || !DiscordUser) return message.reply(`:x: Usage: \`${prefix}edit <LINK> <CHANNEL> <USER> [TEXT...]\`\n\n**Replacements:**\n` + toreplace_format)
         //Edit a Channel
@@ -108,7 +108,7 @@ client.on("message", async (message) => {
         let ChannelLink = args[0];
         if(!ChannelLink) return message.reply(`:x: Usage: \`${prefix}del <LINK>`)
         //Delete a Channel
-        client.YTP.deleteChannel(message.Guild.id, ChannelLink)
+        client.YTP.deleteChannel(message.guild.id, ChannelLink)
         .then(ch =>{
             //console.log(ch) See the Responses: https://github.com/Tomato6966/discord-yt-poster/wiki/Responses
             //send information message
@@ -123,13 +123,13 @@ client.on("message", async (message) => {
         let ChannelLink = args[0];
         if(!ChannelLink) return message.reply(`:x: Usage: \`${prefix}get <LINK>\``)
         //get a Channel
-        client.YTP.getChannel(message.Guild.id, ChannelLink).then(ch => {
+        client.YTP.getChannel(message.guild.id, ChannelLink).then(ch => {
             //console.log(ch) See the Responses: https://github.com/Tomato6966/discord-yt-poster/wiki/Responses
             //send the Information Message
-            message.channel.send(`**Guild:**\n> **\`${client.Guilds.cache.get(ch.DiscordGuild).name}\`**` + "\n" +
-            `**Channel to Post:**\n> **${message.Guild.channels.cache.get(ch.DiscordChannel)}**` + "\n" +
+            message.channel.send(`**Guild:**\n> **\`${client.guilds.cache.get(ch.DiscordGuild).name}\`**` + "\n" +
+            `**Channel to Post:**\n> **${message.guild.channels.cache.get(ch.DiscordChannel)}**` + "\n" +
             `**Channel Link:**\n> **${ch.YTchannel}**` + "\n" +
-            `**Linked User:**\n> **\`${message.Guild.members.cache.get(ch.DiscordUser).user.tag}\`**` + "\n" +
+            `**Linked User:**\n> **\`${message.guild.members.cache.get(ch.DiscordUser).user.tag}\`**` + "\n" +
             `**Last Video:**\n> **\`https://youtube.com/watch=?v${ch.oldvid}\`**` + "\n" +
             `**Message:**\n>>> \`\`\`${ch.message}\`\`\``).then(msg=>msg.react("👍"))
         }).catch(e=>{
@@ -139,10 +139,10 @@ client.on("message", async (message) => {
     }
 
     if (cmd === "getuser" || cmd === "userdetails" || cmd === "userinfoinfo") {
-        let user = message.mentions.users.first() || message.Guild.members.cache.get(args[0])?.user;
+        let user = message.mentions.users.first() || message.guild.members.cache.get(args[0])?.user;
         if(!user) user = message.author;
         //get all channels for a User, instead of using a Link
-        client.YTP.getChannels4User(message.Guild.id, user).then(chs => {
+        client.YTP.getChannels4User(message.guild.id, user).then(chs => {
             //console.log(ch) See the Responses: https://github.com/Tomato6966/discord-yt-poster/wiki/Responses
             //send information, you could do a chs.map(ch=>ch.YTchannel)...
             message.channel.send(`**__All Links__**\n\`\`\`${chs.map(ch=>ch.YTchannel).join("\n")}\`\`\``).then(msg=>msg.react("👍"))
@@ -154,7 +154,7 @@ client.on("message", async (message) => {
 
     if (cmd === "getallchannels") {
         //get all channels
-        client.YTP.getAllChannels(message.Guild.id)
+        client.YTP.getAllChannels(message.guild.id)
         .then(chs =>{
             //console.log(ch) See the Responses: https://github.com/Tomato6966/discord-yt-poster/wiki/Responses
             //send information, you could do a chs.map(ch=>ch.YTchannel)...
@@ -168,7 +168,7 @@ client.on("message", async (message) => {
     if (cmd === "deleteallchannels") {
         if(!message.member.hasPermission("ADMINISTRATOR")) return message.reply(":x: Not allowed!")
         //delete all channels method
-        client.YTP.deleteAllChannels(message.Guild.id)
+        client.YTP.deleteAllChannels(message.guild.id)
         .then(data =>{
             //console.log(ch) See the Responses: https://github.com/Tomato6966/discord-yt-poster/wiki/Responses
             //send a successmessage
