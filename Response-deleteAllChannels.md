@@ -1,6 +1,9 @@
-```js
-YTP.deleteAllChannels(DiscordGuildID)
-```
+## ⬅️ [**GO Back**](https://github.com/Tomato6966/discord-yt-poster/wiki/Responses)
+
+# Method: 
+> ```js
+> YTP.deleteAllChannels(DiscordGuildID)
+> ```
 
 ***
 
