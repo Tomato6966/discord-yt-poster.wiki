@@ -22,7 +22,7 @@ client.on("ready", () => {
 //Log Message
 client.on("message", async (message) => {
     //if in a dm or msg from a bot, return 
-    if (!message.Guild || message.author.bot) return; 
+    if (!message.guild || message.author.bot) return; 
 
     const args = message.content.slice(prefix.length).trim().split(" ");
     const cmd = args.shift().toLowerCase();
@@ -35,8 +35,8 @@ client.on("message", async (message) => {
 
     if (cmd === "set" || cmd === "add" || cmd === "youtube") {
         let ChannelLink = args[0];
-        let DiscordChannel = message.mentions.channels.filter(c => c.Guild.id == message.Guild.id).first() || message.Guild.channels.cache.get(args[1]);
-        let DiscordUser = message.mentions.members.filter(m => m.Guild.id == message.Guild.id).first()?.user || message.Guild.members.cache.get(args[2])?.user;
+        let DiscordChannel = message.mentions.channels.filter(c => c.guild.id == message.guild.id).first() || message.guild.channels.cache.get(args[1]);
+        let DiscordUser = message.mentions.members.filter(m => m.guild.id == message.guild.id).first()?.user || message.guild.members.cache.get(args[2])?.user;
         let Notification = args.slice(3).join(" ") || client.YTP.options.defaults.Notification;
         let preventDuplicates = true;
         //if invalid format send error
@@ -56,7 +56,7 @@ client.on("message", async (message) => {
         let ChannelLink = args[0];
         if(!ChannelLink) return message.reply(`:x: Usage: \`${prefix}del <LINK>`)
         //delete the Channel
-        client.YTP.deleteChannel(message.Guild.id, ChannelLink)
+        client.YTP.deleteChannel(message.guild.id, ChannelLink)
         .then(ch =>{
             //console.log(ch)
             message.reply(`I deleted the Settings for ${ch.YTchannel} (<@${ch.DiscordUser}>), posting in <#${ch.DiscordChannel}>\n\nThe Message:\n${ch.message}`).then(msg=>msg.react("👍"))
