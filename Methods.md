@@ -1,13 +1,13 @@
 # **__Methods__ - Table of Content**
-- [**YTP#setChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpsetchannel---response)
-- [**YTP#getChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetchannel---response)
-- [**YTP#getChannels4User()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetchannels4user---response)
-- [**YTP#editChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpeditchannel---response)
-- [**YTP#deleteChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpdeletechannel---response)
-- [**YTP#getAllChannels()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetallchannels---response)
-- [**YTP#deleteAllChannels()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpdeleteallchannels---response)
-- [**YTP#getChannelInfo()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetchannelinfo---response)
-- [**YTP#getLatestVideos()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetlatestvideos---response)
+- [**YTP#setChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpsetchannel---response----go-up-)
+- [**YTP#getChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetchannel---response----go-up-)
+- [**YTP#getChannels4User()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetchannels4user---response----go-up-)
+- [**YTP#editChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpeditchannel---response----go-up-)
+- [**YTP#deleteChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpdeletechannel---response----go-up-)
+- [**YTP#getAllChannels()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetallchannels---response----go-up-)
+- [**YTP#deleteAllChannels()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpdeleteallchannels---response----go-up-)
+- [**YTP#getChannelInfo()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetchannelinfo---response----go-up-)
+- [**YTP#getLatestVideos()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetlatestvideos---response----go-up-)
 
 ***
 
