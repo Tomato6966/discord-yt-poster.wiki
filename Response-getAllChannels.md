@@ -1,5 +1,5 @@
 ```js
-YTP.getAllChannels(DiscordGuildID, ChannelLink)
+YTP.getAllChannels(DiscordGuildID)
 ```
 
 ***
