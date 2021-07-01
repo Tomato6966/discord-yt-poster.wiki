@@ -22,6 +22,6 @@
         - [*YTP#getChannelInfo()*](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-delgetChannelInfoChannel)
         - [*YTP#getLatestVideos()*](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getLatestVideos)
 
-    - [**Examples**]
+    - [**Examples**](https://github.com/Tomato6966/discord-yt-poster/wiki/Examples)
         - [*Basic, simple Example*](https://github.com/Tomato6966/discord-yt-poster/wiki/Basic-Example-Bot)
         - [*All Commands, Example*](https://github.com/Tomato6966/discord-yt-poster/wiki/Example-with-all-Commands)
