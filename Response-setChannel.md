@@ -4,7 +4,7 @@ YTP.setChannel(ChannelLink, DiscordChannel, DiscordUser, Notification, preventDu
 
 ***
 
-> *Returns:* **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) <{ChannelData-[OBJECT](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)}>**
+> *Returns:* **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) <{DB-ChannelData-[OBJECT](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)}>**
 
 ***
 
