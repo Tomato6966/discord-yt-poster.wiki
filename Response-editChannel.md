@@ -25,7 +25,7 @@ YTP.editChannel(ChannelLink, DiscordChannel, DiscordUser, Notification, preventD
             DiscordChannel: '859790431645466624',
             DiscordUser: '442355791412854784',
             oldvid: 'dKOLavT1pJ0',
-            alrsent: [Array],
+            alrsent: [ 'dKOLavT1pJ0' ],
             message: '<@{discorduser}> Posted: **{videotitle}**, as \`{videoauthorname}\`\n{videourl}'
         }
     ],
