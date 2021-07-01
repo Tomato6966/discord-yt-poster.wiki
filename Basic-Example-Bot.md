@@ -1,4 +1,6 @@
 # Not that this is just, a VERY SIMPLE EXAMPLE, you can see a More "Advanced" Example [HERE](https://github.com/Tomato6966/discord-yt-poster/wiki/example-with-all-commands)!
+> [**Join my Discord Server for help**](https://discord.gg/FQGXbypRf8)
+
 ```js
 //require the Module
 const YoutubePoster = require("discord-yt-poster");
