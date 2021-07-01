@@ -1,12 +1,12 @@
 ```js
 YTP.setChannel(ChannelLink, DiscordChannel, DiscordUser, Notification, preventDuplicates = true)
-```js
-
 ```
+
+```js
 //Returns { PROMISE }
-```js
-
 ```
+
+```js
 EXAMPLE DATA:
    {
        YTchannel: 'https://youtube.com/c/Tomato6966',
