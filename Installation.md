@@ -15,3 +15,7 @@ client.YTP.<Method>(<Options>); //returns -> Promise -> <OBJECT/ARRAY -- CHANNEL
 ## 📫 **Join our [Discord Server](https://discord.gg/FQGXbypRf8) for Support**
 
 ***
+
+## ❓ **See the possible [Options](https://github.com/Tomato6966/discord-yt-poster/wiki/Options) when creating a YoutubePoster Class**
+
+***
