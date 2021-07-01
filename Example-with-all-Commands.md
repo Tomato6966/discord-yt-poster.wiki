@@ -2,9 +2,11 @@
 > [**Join my Discord Server for help**](https://discord.gg/FQGXbypRf8)
 
 ```js
-//Import the Module directly, as with an forc ;) as well as discord.js and create a new client for discord bot & memer Bot
+//require the Module
 const YoutubePoster = require("discord-yt-poster");
+//require discord.js
 const Discord = require("discord.js");
+//Create the Bot
 const client = new Discord.Client();
 //get the prefix
 const prefix = require("./config.json").prefix;
