@@ -43,7 +43,7 @@ client.on("ready", () => {
 });
 ```
 
-# MongoDb, provider
+# SQLITE, provider
 > `npm i @joshdb/sqlite`
 ```js
 const YoutubePoster = require("discord-yt-poster");
@@ -61,7 +61,7 @@ client.on("ready", () => {
 });
 ```
 
-# MongoDb, provider
+# IndexedDb, provider
 > `npm i @joshdb/indexeddb`
 ```js
 const YoutubePoster = require("discord-yt-poster");
