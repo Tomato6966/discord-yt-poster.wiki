@@ -1,4 +1,4 @@
-# **YTP#setChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-setChannel)
+## **YTP#setChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-setChannel)
 ```js
 /** Set a new YTChannel to a Guild ID
  * @param {string} ChannelLink Youtube Channel Link, example: https://youtube.com/c/Tomato6966
@@ -14,7 +14,7 @@ YTP.setChannel(ChannelLink, DiscordChannel, DiscordUser, Notification = this.opt
 
 ***
 
-# **YTP#getChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getChannel)
+## **YTP#getChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getChannel)
 ```js
 /** Get YTChannel for LINK
  * @param {string} DiscordGuildID Discord Guild id
@@ -26,7 +26,7 @@ YTP.getChannel(DiscordGuildID, ChannelLink)
 
 ***
 
-# **YTP#getChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getChannel)
+## **YTP#getChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getChannel)
 ```js
 /** Get YTChannel for LINK
  * @param {string} DiscordGuildID Discord Guild id
@@ -38,7 +38,7 @@ YTP.getChannel(DiscordGuildID, ChannelLink)
 
 ***
 
-# **YTP#getChannels4User() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getChannels4User)
+## **YTP#getChannels4User() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getChannels4User)
 ```js
 /** Get YTChannels for User
  * @param {string} DiscordGuildID Discord Guild id
@@ -50,7 +50,7 @@ YTP.getChannels4User(DiscordGuildID, DiscordUser)
 
 ***
 
-# **YTP#editChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-editChannel)
+## **YTP#editChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-editChannel)
 ```js
 /** Edit a specific YTChannel in a Guild ID
  * @param {string} ChannelLink Youtube Channel Link, example: https://youtube.com/c/Tomato6966
@@ -64,7 +64,7 @@ YTP.editChannel(ChannelLink, DiscordChannel, DiscordUser, Notification = this.op
 
 ***
 
-# **YTP#deleteChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-deleteChannel)
+## **YTP#deleteChannel() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-deleteChannel)
 ```js
 /** Delete a specific YTChannel in a Guild
  * @param {string} DiscordGuildID Discord Guild id
@@ -76,7 +76,7 @@ YTP.deleteChannel(DiscordGuildID, ChannelLink)
 
 ***
 
-# **YTP#getAllChannels() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getAllChannels)
+## **YTP#getAllChannels() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getAllChannels)
 ```js
 /** Gets all Channels of a Guild
  * @param {string} DiscordGuildID Discord Guild id
@@ -87,7 +87,7 @@ YTP.getAllChannels(DiscordGuildID)
 
 ***
 
-# **YTP#deleteAllChannels() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-deleteAllChannels)
+## **YTP#deleteAllChannels() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-deleteAllChannels)
 ```js
 /** Delete all Channels in a GUild
  * @param {string} DiscordGuildID Discord Guild id
@@ -98,7 +98,7 @@ YTP.deleteAllChannels(DiscordGuildID)
 
 ***
 
-# **YTP#getChannelInfo() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getChannelInfo)
+## **YTP#getChannelInfo() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getChannelInfo)
 ```js
 /** Get Channel Information about a LINK
  * @param {string} ChannelLink Youtube Channel Link, example: https://youtube.com/c/Tomato6966
@@ -109,7 +109,7 @@ YTP.getChannelInfo(YOUTUBECHANNELLINK)
 
 ***
 
-# **YTP#getLatestVideos() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getLatestVideos)
+## **YTP#getLatestVideos() `->`** [`Response`](https://github.com/Tomato6966/discord-yt-poster/wiki/Response-getLatestVideos)
 ```js
 /** Get Videos of a LINK
  * @param {string} ChannelLink Youtube Channel Link, example: https://youtube.com/c/Tomato6966
