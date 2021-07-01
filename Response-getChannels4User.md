@@ -1,6 +1,9 @@
-```js
-YTP.getChannels4User(DiscordGuildID, DiscordUser)
-```
+## ⬅️ [**GO Back**](https://github.com/Tomato6966/discord-yt-poster/wiki/Responses)
+
+# Method: 
+> ```js
+> YTP.getChannels4User(DiscordGuildID, DiscordUser)
+> ```
 
 ***
 
