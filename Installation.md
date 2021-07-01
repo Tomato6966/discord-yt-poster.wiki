@@ -1,3 +1,8 @@
+# **Installation** 
+```sh
+npm install discord-yt-poster@latest
+```
+
 ```js
 const YoutubePoster = require("discord-yt-poster");
 //Suggesting to require it once the bot is online, to reduce bugs...
