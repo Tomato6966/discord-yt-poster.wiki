@@ -3,7 +3,7 @@
 
 ```js
 //Import the Module directly, as with an forc ;) as well as discord.js and create a new client for discord bot & memer Bot
-const YoutubePoster = require("../index.js");
+const YoutubePoster = require("discord-yt-poster");
 const Discord = require("discord.js");
 const client = new Discord.Client();
 //get the prefix
