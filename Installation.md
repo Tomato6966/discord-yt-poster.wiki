@@ -2,7 +2,7 @@
 ```sh
 npm install discord-yt-poster@latest
 ```
-IT IS IMPORTANT, to add that it once the BOT IS ONLINE!
+
 ```js
 const YoutubePoster = require("discord-yt-poster");
 //Suggesting to require it once the bot is online, to reduce bugs...
