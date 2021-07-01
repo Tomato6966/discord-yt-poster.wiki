@@ -1,4 +1,4 @@
-# **__Methods__ - Table of Content**
+# 🧾 **__Methods__ - Table of Content**
 - [**YTP#setChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpsetchannel---response----go-up-)
 - [**YTP#getChannel()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetchannel---response----go-up-)
 - [**YTP#getChannels4User()**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods#ytpgetchannels4user---response----go-up-)
