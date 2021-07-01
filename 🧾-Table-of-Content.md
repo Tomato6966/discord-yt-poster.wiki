@@ -1,6 +1,10 @@
 # 🧾 **Overall - Table of Content**
 
+
 - [__**HOME**__](https://github.com/Tomato6966/discord-yt-poster/wiki)
+  - [Installation](https://github.com/Tomato6966/discord-yt-poster/wiki/Installation)
+  - [Options](https://github.com/Tomato6966/discord-yt-poster/wiki/Options)
+  - [Databases](https://github.com/Tomato6966/discord-yt-poster/wiki/Databases)
 
 - [**🧾 Table of Content**](https://github.com/Tomato6966/discord-yt-poster/wiki/🧾-Table-of-Content)
     - [**Methods**](https://github.com/Tomato6966/discord-yt-poster/wiki/Methods)
