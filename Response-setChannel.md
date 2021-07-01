@@ -2,9 +2,11 @@
 YTP.setChannel(ChannelLink, DiscordChannel, DiscordUser, Notification, preventDuplicates = true)
 ```
 
-```js
-//Returns { PROMISE }
-```
+***
+
+> *Returns:* **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) <{ChannelData-[OBJECT](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)}>**
+
+***
 
 ```js
 EXAMPLE DATA:
