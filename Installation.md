@@ -1,4 +1,6 @@
-ng to require it once the bot is online, to reduce bugs...
+```js
+const YoutubePoster = require("discord-yt-poster");
+//Suggesting to require it once the bot is online, to reduce bugs...
 client.on("ready", () => client.YTP = new YoutubePoster(client));
 //use the methods
 client.YTP.<Method>(<Options>); //returns -> Promise -> <OBJECT/ARRAY -- CHANNEL DATA>
