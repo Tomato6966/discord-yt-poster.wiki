@@ -4,7 +4,7 @@ YTP.delChannel(DiscordGuildID, ChannelLink)
 
 ***
 
-> *Returns:* **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) <{DB-ChannelData-[OBJECT](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)}>**
+> *Returns:* **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) <{DB-Data-[OBJECT](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)}>**
 
 ***
 
