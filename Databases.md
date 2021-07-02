@@ -36,6 +36,7 @@ client.on("ready", () => {
             },
             provider: JoshMongo, 
             providerOptions: {
+               collection: "YoutubePoster",
                url: 'mongodb://localhost'
             },
         };
