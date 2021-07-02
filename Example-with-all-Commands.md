@@ -8,6 +8,7 @@
    "prefix": "!"
 }
 ```
+**`index.js` File:**
 ```js
 //require the Module
 const YoutubePoster = require("discord-yt-poster");
