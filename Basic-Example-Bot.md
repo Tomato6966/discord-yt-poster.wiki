@@ -33,37 +33,54 @@ client.on("message", async (message) => {
         `**\`{videoauthorname}\` ==> Channelauthor NAME**` + "\n" +
         `**\`{discorduser}\` ==> ID of the LINKED USER**`;
 
-    if (cmd === "set" || cmd === "add" || cmd === "youtube") {
+     if (cmd === "set" || cmd === "add" || cmd === "youtube") {
+        if (!message.member.hasPermission("ADMINISTRATOR")) return message.channel.send({
+            embed: new Discord.MessageEmbed().setColor("RED").setDescription(":x: You are not allowed to execute this Command!")
+        })
         let ChannelLink = args[0];
         let DiscordChannel = message.mentions.channels.filter(c => c.guild.id == message.guild.id).first() || message.guild.channels.cache.get(args[1]);
         let DiscordUser = message.mentions.members.filter(m => m.guild.id == message.guild.id).first()?.user || message.guild.members.cache.get(args[2])?.user;
         let Notification = args.slice(3).join(" ") || client.YTP.options.defaults.Notification;
         let preventDuplicates = true;
-        //if invalid format send error
-        if(!ChannelLink || !DiscordChannel || !DiscordUser) return message.reply(`:x: Usage: \`${prefix}set <LINK> <CHANNEL> <USER> [TEXT...]\`\n\n**Replacements:**\n` + toreplace_format + `**__DEFAULT MESSAGE:__** \`\`\`${client.YTP.options.defaults.Notification}\`\`\``)
-        //set the new Channel
-        client.YTP.setChannel(ChannelLink, DiscordChannel, DiscordUser, Notification, preventDuplicates = true)
-        .then(ch =>{
-            //console.log(ch)
-            message.reply(`I will now post Notifications for ${ch.YTchannel} (<@${ch.DiscordUser}>) in <#${ch.DiscordChannel}>\n\nThe Message:\n${ch.message}`).then(msg=>msg.react("👍"))
-        }).catch(e=>{
-            console.log(e);
-            message.reply(`${e.message ? e.message : e}`, {code: "js"})
+        if (!ChannelLink || !DiscordChannel || !DiscordUser) return message.channel.send({
+            embed: new Discord.MessageEmbed().setColor("RED").setDescription(`:x: Usage: \`${prefix}set <LINK> <CHANNEL> <USER> [TEXT...]\`\n\n**Replacements:**\n` + toreplace_format)
         })
+        //set a Channel
+        client.YTP.setChannel(ChannelLink, DiscordChannel, DiscordUser, Notification, preventDuplicates = true)
+            .then(ch => {
+                //console.log(ch) See the Responses: https://github.com/Tomato6966/discord-yt-poster/wiki/Responses
+                //send the information
+                message.channel.send({
+                    embed: new Discord.MessageEmbed().setColor("GREEN").setDescription(`I will now post Notifications for ${ch.YTchannel} (<@${ch.DiscordUser}>) in <#${ch.DiscordChannel}>\n\nThe Message:\n${ch.message}`)
+                }).then(msg => msg.react("👍"))
+            }).catch(e => {
+                console.log(e);
+                message.channel.send(`${e.message ? e.message : e}`, {
+                    code: "js"
+                })
+            })
     }
 
     if (cmd === "remove" || cmd === "delete" || cmd == "del") {
-        let ChannelLink = args[0];
-        if(!ChannelLink) return message.reply(`:x: Usage: \`${prefix}del <LINK>`)
-        //delete the Channel
-        client.YTP.deleteChannel(message.guild.id, ChannelLink)
-        .then(ch =>{
-            //console.log(ch)
-            message.reply(`I deleted the Settings for ${ch.YTchannel} (<@${ch.DiscordUser}>), posting in <#${ch.DiscordChannel}>\n\nThe Message:\n${ch.message}`).then(msg=>msg.react("👍"))
-        }).catch(e=>{
-            console.log(e);
-            message.reply(`${e.message ? e.message : e}`, {code: "js"})
+        if (!message.member.hasPermission("ADMINISTRATOR")) return message.channel.send({
+            embed: new Discord.MessageEmbed().setColor("RED").setDescription(":x: You are not allowed to execute this Command!")
         })
+        let ChannelLink = args[0];
+        if (!ChannelLink) return message.channel.send(`:x: Usage: \`${prefix}del <LINK>`)
+        //Delete a Channel
+        client.YTP.deleteChannel(message.guild.id, ChannelLink)
+            .then(ch => {
+                //console.log(ch) See the Responses: https://github.com/Tomato6966/discord-yt-poster/wiki/Responses
+                //send information message
+                message.channel.send({
+                    embed: new Discord.MessageEmbed().setColor("GREEN").setDescription(`I deleted the Settings for ${ch.deletedChannel.YTchannel} (<@${ch.deletedChannel.DiscordUser}>), posting in <#${ch.deletedChannel.DiscordChannel}>\n\nThe Message:\n${ch.deletedChannel.message}`)
+                }).then(msg => msg.react("👍"))
+            }).catch(e => {
+                console.log(e);
+                message.channel.send(`${e.message ? e.message : e}`, {
+                    code: "js"
+                })
+            })
     }
 });
 
