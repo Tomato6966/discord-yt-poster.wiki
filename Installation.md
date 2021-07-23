@@ -1,7 +1,9 @@
-## Preinstallation for Windows: (if not installed yet)
+## Preinstallation for Windows: (if not installed yet) [in an ADMIN TERMINAL]
 ```sh
 npm i -g --add-python-to-path --vs2015 --production windows-build-tools
-``` ```sh
+``` 
+### [in a new ADMIN TERMINAL]
+```sh
 npm i -g node-gyp@latest
 ```
 
