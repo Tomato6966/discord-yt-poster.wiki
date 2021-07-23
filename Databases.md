@@ -1,11 +1,21 @@
-~~# **This is powered by the Database module, which we use!**~~
+<h1 style="background-color: red"> SINCE `v3.0.0` THIS IS NOT SUPPORTED ANYMORE! </h1>
 
-~~# Credits too: [JOSH](https://josh.evie.dev/)~~
+<br>
+<br>
 
-~~# > [Click here to see the Providers information](https://josh.evie.dev/providers/about)~~
+***
+
+<br>
+<br>
+
+### **This is powered by the Database module, which we use!**
+
+### Credits too: [JOSH](https://josh.evie.dev/)
+
+### > [Click here to see the Providers information](https://josh.evie.dev/providers/about)
 
 
-~~# JSON, provider | DEFAULT (not needed to define it, but you can~~
+### JSON, provider | DEFAULT (not needed to define it, but you can
 ```js
 const YoutubePoster = require("discord-yt-poster");
 //Create a Client with OPTIONS
