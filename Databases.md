@@ -1,4 +1,4 @@
-<h1 style="background-color: red"> SINCE `v3.0.0` THIS IS NOT SUPPORTED ANYMORE! </h1>
+# style="background-color: red"> SINCE `v3.0.0` THIS IS NOT SUPPORTED ANYMORE!
 
 <br>
 <br>
