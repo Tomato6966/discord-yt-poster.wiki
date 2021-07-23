@@ -322,8 +322,6 @@ client.on("message", async (message) => {
         })
     }
 });
-    }
-});
 
 //login to the Discord Bot
 client.login(require("./config.json").token)
