@@ -2,7 +2,7 @@
 ```sh
 npm i -g --add-python-to-path --vs2015 --production windows-build-tools
 ``` 
-### [in a new ADMIN TERMINAL]
+#### [in a new ADMIN TERMINAL]
 ```sh
 npm i -g node-gyp@latest
 ```
