@@ -1,4 +1,4 @@
-## Preinstallation for Windows: (if not installed yet) [in an ADMIN TERMINAL]
+### Preinstallation for Windows: (if not installed yet) [in an ADMIN TERMINAL]
 ```sh
 npm i -g --add-python-to-path --vs2015 --production windows-build-tools
 ``` 
@@ -6,8 +6,7 @@ npm i -g --add-python-to-path --vs2015 --production windows-build-tools
 ```sh
 npm i -g node-gyp@latest
 ```
-
-## Preinstallation for Linux: (if not installed yet)
+### Preinstallation for Linux: (if not installed yet)
 ```sh
 sudo apt-get install build-essential
 ```
