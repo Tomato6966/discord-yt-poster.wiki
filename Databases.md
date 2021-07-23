@@ -1,4 +1,6 @@
-# style="background-color: red"> SINCE `v3.0.0` THIS IS NOT SUPPORTED ANYMORE!
+# SINCE `v3.0.0` THIS IS NOT SUPPORTED ANYMORE!
+
+***
 
 <br>
 <br>
@@ -7,6 +9,8 @@
 
 <br>
 <br>
+
+***
 
 ### **This is powered by the Database module, which we use!**
 
