@@ -1,3 +1,15 @@
+## Preinstallation for Windows: (if not installed yet)
+```sh
+npm i -g --add-python-to-path --vs2015 --production windows-build-tools
+``` ```sh
+npm i -g node-gyp@latest
+```
+
+## Preinstallation for Linux: (if not installed yet)
+```sh
+sudo apt-get install build-essential
+```
+
 # **Installation** 
 ```sh
 npm install discord-yt-poster@latest
